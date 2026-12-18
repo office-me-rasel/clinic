@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- SEO: এলাকার নাম বদলাতে চাইলে নিচের title/description/keywords-এ বদলান (সার্চ ইঞ্জিন এখান থেকেই পড়ে) -->
+<title>ইসলামিয়া হোমিও ক্লিনিক | দাউদকান্দি, কুমিল্লা ও যাত্রাবাড়ী, ঢাকায় সেরা হোমিও ডাক্তার – ডাঃ মোঃ হানিফ মিয়া</title>
+<meta name="description" content="দাউদকান্দি, কুমিল্লা ও যাত্রাবাড়ী, ঢাকায় অভিজ্ঞ হোমিও ডাক্তার ডাঃ মোঃ হানিফ মিয়া। টনসিল, অ্যালার্জি, হাঁপানি, চর্মরোগ, গ্যাস্ট্রিক, বাত-ব্যথা, পাইলস ও শিশুরোগের নিরাপদ চিকিৎসা। ফোনে বা WhatsApp-এ সিরিয়াল দিন।">
+<meta name="keywords" content="হোমিও ডাক্তার, দাউদকান্দি হোমিও ডাক্তার, কুমিল্লা হোমিও ডাক্তার, যাত্রাবাড়ী হোমিও ডাক্তার, হোমিওপ্যাথি চিকিৎসা, ইসলামিয়া হোমিও ক্লিনিক, হানিফ মিয়া, অনলাইন হোমিও পরামর্শ, Islamia Homeo Clinic, homeopathic doctor">
+<meta property="og:title" content="ইসলামিয়া হোমিও ক্লিনিক – ডাঃ মোঃ হানিফ মিয়া">
+<meta property="og:description" content="প্রাকৃতিক উপায়ে স্থায়ী ও নিরাপদ চিকিৎসা। WhatsApp-এ সিরিয়াল দিন।">
+<meta property="og:image" content="images/clinic.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a7a42">
+<link rel="icon" href="images/logo.jpg">
+<script>try{var t=localStorage.getItem('theme');if(!t&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="notice" class="notice" hidden></div>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-top">
+    <img class="logo" id="dLogo" alt="">
+    <strong id="dName"></strong>
+    <button class="close" id="drawerClose" data-al="close">✕</button>
+  </div>
+  <nav id="drawerNav"></nav>
+  <div class="drawer-btns">
+    <a class="btn btn-block" id="dCall" data-i="call"></a>
+    <a class="btn btn-wa btn-block" id="dWa" target="_blank" rel="noopener" data-i="waSerial"></a>
+  </div>
+</aside>
+
+<header class="header">
+  <div class="wrap header-in">
+    <div class="hleft">
+      <button class="ibtn" id="menuBtn" data-al="menu" aria-controls="drawer">☰</button>
+      <a href="#home" class="brand"><img class="logo" id="logoImg" alt=""><span id="brandName"></span></a>
+    </div>
+    <div class="tools">
+      <button class="lang" id="langBtn" data-al="langAl"><b data-l="bn">BN</b><b data-l="en">EN</b></button>
+      <button class="ibtn" id="themeBtn" data-al="themeAl">🌙</button>
+      <a class="btn btn-sm" id="headCall">📞<span class="lbl" data-i="callLbl"></span></a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="hero-sub" id="heroClinic"></p>
+        <h1 id="heroSlogan"></h1>
+        <p class="hero-doc" id="heroDoc"></p>
+        <div class="btns">
+          <a class="btn" id="heroCall" data-i="call"></a>
+          <a class="btn btn-wa" id="heroWa" target="_blank" rel="noopener" data-i="waSerial"></a>
+        </div>
+      </div>
+      <div class="hero-photo"><img id="heroImg" alt=""></div>
+    </div>
+  </section>
+
+  <section class="cover"><div class="wrap"><img id="coverImg" alt=""></div></section>
+
+  <section id="doctor" class="sec">
+    <div class="wrap"><h2 data-i="nav_doctor"></h2><div class="doc-card card" id="docCard"></div></div>
+  </section>
+
+  <section id="services" class="sec alt">
+    <div class="wrap">
+      <h2 data-i="nav_services"></h2>
+      <div class="card special" id="specialBox" hidden></div>
+      <input type="search" id="search" class="search" data-ph="searchPh">
+      <div class="grid" id="diseaseGrid"></div>
+      <p id="noResult" class="muted" hidden data-i="noResult"></p>
+    </div>
+  </section>
+
+  <section id="why" class="sec">
+    <div class="wrap"><h2 data-i="nav_why"></h2><div class="grid g3" id="whyGrid"></div></div>
+  </section>
+
+  <section id="fees" class="sec alt">
+    <div class="wrap"><h2 data-i="nav_fees"></h2><div class="grid g2" id="feeGrid"></div></div>
+  </section>
+
+  <section id="serial" class="sec">
+    <div class="wrap narrow">
+      <h2 data-i="h_serial"></h2>
+      <form id="serialForm" class="card form">
+        <label><span data-i="f_name"></span><input name="name" required data-ph="ph_name"></label>
+        <label><span data-i="f_age"></span><input name="age" type="number" min="0" max="120" required data-ph="ph_age"></label>
+        <label><span data-i="f_problem"></span><textarea name="problem" rows="3" required data-ph="ph_problem"></textarea></label>
+        <label><span data-i="f_chamber"></span><select name="chamber" id="chamberSelect" required></select></label>
+        <label><span data-i="f_date"></span><input name="date" id="dateInput" type="date" required></label>
+        <button class="btn btn-wa btn-block" type="submit" data-i="f_send"></button>
+        <p class="muted small" data-i="f_note"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="reviews" class="sec alt">
+    <div class="wrap"><h2 data-i="nav_reviews"></h2><div class="grid" id="reviewGrid"></div></div>
+  </section>
+
+  <section id="gallery" class="sec">
+    <div class="wrap"><h2 data-i="nav_gallery"></h2><div class="gallery" id="galleryGrid"></div></div>
+  </section>
+
+  <section id="articles" class="sec alt">
+    <div class="wrap"><h2 data-i="h_articles"></h2><div class="grid" id="articleGrid"></div></div>
+  </section>
+
+  <section id="faq" class="sec">
+    <div class="wrap narrow"><h2 data-i="nav_faq"></h2><div id="faqList"></div></div>
+  </section>
+
+  <section id="chambers" class="sec alt">
+    <div class="wrap"><h2 data-i="h_chambers"></h2><div class="grid g3" id="chamberGrid"></div></div>
+  </section>
+
+  <section id="contact" class="sec contact">
+    <div class="wrap center">
+      <h2 data-i="nav_contact"></h2>
+      <p id="contactText"></p>
+      <button class="vcard" id="cardBtn" hidden><img id="cardImg" alt="" loading="lazy"></button>
+      <p class="small vcard-lbl" id="cardLbl" data-i="cardLbl" hidden></p>
+      <div class="btns c">
+        <a class="btn btn-lg" id="contactCall" data-i="call"></a>
+        <a class="btn btn-lg btn-wa" id="contactWa" target="_blank" rel="noopener" data-i="waChat"></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap center">
+    <strong id="fName"></strong>
+    <p id="fDoc"></p>
+    <p><a id="fPhone"></a></p>
+    <div class="share"><span data-i="share"></span>
+      <a id="shFb" target="_blank" rel="noopener">Facebook</a>
+      <a id="shWa" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <p class="small" id="fCopy"></p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a id="mCall" data-i="call"></a>
+  <a id="mWa" class="wa" target="_blank" rel="noopener" data-i="waSerial"></a>
+</div>
+
+<dialog id="modal" class="modal">
+  <button class="close" id="closeModal" data-al="close">✕</button>
+  <div id="modalBody"></div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
